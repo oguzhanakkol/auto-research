@@ -9,8 +9,8 @@ let toHtml = null;
 if (libraries) {
   const [{ Marked }, { default: katex }, { default: purify }] = libraries;
   const marked = new Marked({ breaks: true, gfm: true }, katex({ throwOnError: false, nonStandard: true, output: "html" }));
-  // Agents are untrusted: no scripts, forms or remote images.
-  const rules = { FORBID_TAGS: ["img", "form", "input", "button", "iframe", "video", "audio", "svg", "style"] };
+  // Agents are untrusted: no scripts, forms or remote images. KaTeX draws roots with svg and path.
+  const rules = { FORBID_TAGS: ["img", "form", "input", "button", "iframe", "video", "audio", "style", "image", "feimage", "use", "foreignobject"] };
   toHtml = text => purify.sanitize(marked.parse(text
     .replace(/\\\[([\s\S]+?)\\\]/g, (_, math) => `\n$$\n${math.trim()}\n$$\n`).replace(/\\\((.+?)\\\)/g, "$$$1$$")), rules);
 }
@@ -21,7 +21,7 @@ export function prose(text) {
   const box = element("div", "prose", text);
   if (toHtml) {
     box.innerHTML = toHtml(text);
-    box.querySelectorAll("a").forEach(a => Object.assign(a, { target: "_blank", rel: "noreferrer" }));
+    box.querySelectorAll("a").forEach(a => { a.setAttribute("target", "_blank"); a.setAttribute("rel", "noreferrer"); });
   } else box.classList.add("plain");
   return box;
 }

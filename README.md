@@ -17,6 +17,8 @@ as the judge. An early prototype for the M-BatON study group (https://baton.oakk
 
 For simplicity (we are aware that this could be done in better and more efficient way but we kept it this way because its much more manageable and suits our needs) user talks to one agent, the master. It plans the work and directs the others:
 
+<p align="center"><img src="docs/demo.png" width="900" alt="The web page: the team of pixel art agents around the master on the left, their conversation with rendered formulas on the right"></p>
+
 To overcome the AI hallucinating issue at the end Lean checks the proof, and user confirm that the Lean statement says what he/she meant.
 
 ## Install
