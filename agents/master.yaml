@@ -1,0 +1,5 @@
+role: leads the team
+model: {claude: opus}
+owns: [STATUS.md]
+character: king
+color: "#7c5cff"

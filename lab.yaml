@@ -1,0 +1,4 @@
+backend: claude                    # claude | codex (an agent may override it in its own YAML)
+max_turns: 60                      # agent turns allowed before the lab waits for you
+turn_timeout: 30                   # minutes
+shared: [lean/.lake/packages]      # big folders of template/ that runs link to instead of copying

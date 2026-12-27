@@ -1,0 +1,6 @@
+role: algebraic geometry
+model: {claude: opus}
+tools: [Bash]
+owns: ["macaulay2/**"]
+character: geometer
+color: "#c2569b"

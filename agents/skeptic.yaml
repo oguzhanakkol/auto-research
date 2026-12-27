@@ -1,0 +1,6 @@
+role: cross check
+model: {claude: opus}
+tools: [Bash]
+owns: [notes/skeptic.md]
+character: detective
+color: "#a9793f"

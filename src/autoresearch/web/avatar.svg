@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="160" height="160" shape-rendering="crispEdges">
+  <title>auto-research</title>
+  <!-- a blackboard robot in a doctoral cap -->
+  <path fill="#f2b134" d="M1 0h14v1h1v14h-1v1H1v-1H0V1h1z"/>
+  <path fill="#23395b" d="M6 1h4v1h-4zM3 2h10v1h-10zM1 3h6v1h-6zM8 3h7v1h-7zM3 4h5v1h-5zM12 4h1v1h-1zM3 15h4v1h-4zM9 15h4v1h-4z"/>
+  <path fill="#152641" d="M4 5h8v1h-8z"/>
+  <path fill="#d8432f" d="M7 3h1v1h-1zM8 4h4v1h-4zM13 4h1v1h-1zM13 5h1v1h-1zM13 6h1v1h-1zM13 7h2v1h-2zM7 15h2v1h-2z"/>
+  <path fill="#fff8e7" d="M3 6h10v1h-10zM3 7h1v1h-1zM12 7h1v1h-1zM3 8h1v1h-1zM12 8h1v1h-1zM3 9h1v1h-1zM12 9h1v1h-1zM3 10h1v1h-1zM12 10h1v1h-1zM3 11h1v1h-1zM12 11h1v1h-1zM3 12h1v1h-1zM12 12h1v1h-1zM3 13h10v1h-10z"/>
+  <path fill="#8a6d3b" d="M2 8h1v1h-1zM13 8h1v1h-1zM2 9h1v1h-1zM13 9h1v1h-1zM5 14h6v1h-6z"/>
+  <path fill="#1f5b4c" d="M4 7h8v1h-8zM4 8h1v1h-1zM6 8h4v1h-4zM11 8h1v1h-1zM4 9h1v1h-1zM6 9h4v1h-4zM11 9h1v1h-1zM4 10h8v1h-8zM4 11h2v1h-2zM7 11h2v1h-2zM10 11h2v1h-2zM4 12h3v1h-3zM9 12h3v1h-3z"/>
+  <path fill="#fff8e7" d="M5 8h1v1h-1zM10 8h1v1h-1zM5 9h1v1h-1zM10 9h1v1h-1zM6 11h1v1h-1zM9 11h1v1h-1zM7 12h2v1h-2z"/>
+</svg>

@@ -1,0 +1,7 @@
+role: Lean proof
+model: {claude: opus}
+tools: [Bash]
+owns: [lean/Hyp/Proof.lean, "lean/Hyp/Lemmas/**", notes/prover.md]
+check: python checks/lean_proof.py
+character: scholar
+color: "#b0413e"

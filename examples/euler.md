@@ -1,0 +1,1 @@
+For every natural number n, the number n² + n + 41 is prime.

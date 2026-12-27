@@ -1,0 +1,6 @@
+role: LaTeX paper
+model: {claude: sonnet}
+tools: [Bash]
+owns: ["paper/**"]
+character: monk
+color: "#8a5a44"

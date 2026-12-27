@@ -1,0 +1,6 @@
+role: Lean statement
+model: {claude: opus}
+tools: [Bash]
+owns: [lean/Hyp/Statement.lean, notes/formalizer.md]
+character: gentleman
+color: "#4a5b8c"

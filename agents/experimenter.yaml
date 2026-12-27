@@ -1,0 +1,6 @@
+role: Python experiments
+model: {claude: sonnet}
+tools: [Bash]
+owns: ["python/**"]
+character: scientist
+color: "#2fa3b5"

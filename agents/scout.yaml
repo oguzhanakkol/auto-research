@@ -1,0 +1,6 @@
+role: literature
+model: {claude: sonnet}
+tools: [WebSearch, WebFetch]
+owns: ["literature/**"]
+character: explorer
+color: "#3f9d6b"

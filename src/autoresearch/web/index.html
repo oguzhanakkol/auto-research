@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>auto-research</title>
+<link rel="icon" href="avatar.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/stix-two-text@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/stix-two-text@5/wght-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/jetbrains-mono@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
+<link rel="stylesheet" href="style.css">
+
+<header>
+  <h1 id="title">auto-research</h1>
+  <dl id="counters">
+    <div><dt>calls</dt><dd id="calls">0</dd></div>
+    <div><dt>tokens</dt><dd id="tokens">0</dd></div>
+    <div><dt>cost</dt><dd id="cost">$0.00</dd></div>
+  </dl>
+  <button id="browse">Runs</button>
+  <button id="pause">Pause</button>
+  <button id="new">New run</button>
+</header>
+<ol id="plan" aria-label="Plan"></ol>
+
+<main>
+  <section id="stage" aria-label="The team"><svg id="wires" aria-hidden="true"></svg></section>
+
+  <section id="talk">
+    <nav id="tabs"></nav>
+    <div id="profile"></div>
+    <div id="feed"></div>
+    <iframe id="paper" title="Paper" hidden></iframe>
+    <form id="composer">
+      <p id="notice"></p>
+      <textarea id="text" rows="2" aria-label="Message to the master" placeholder="Talk to the master" required></textarea>
+      <button>Send</button>
+    </form>
+  </section>
+</main>
+
+<dialog id="library" aria-label="Runs">
+  <header><h2>Runs</h2><input id="search" type="search" placeholder="Search" aria-label="Search runs"><button id="leave" aria-label="Close">×</button></header>
+  <ul id="runs"></ul>
+</dialog>
+
+<dialog id="dialog">
+  <form method="dialog">
+    <label for="hypothesis">Your hypothesis, in ordinary mathematical language. LaTeX between $ signs is fine.</label>
+    <textarea id="hypothesis" rows="6"></textarea>
+    <label>Run the agents with
+      <select id="backend"><option value="claude">Claude Code</option><option value="codex">Codex</option></select>
+    </label>
+    <menu><button value="cancel" class="quiet">Cancel</button><button value="start">Start</button></menu>
+  </form>
+</dialog>
+
+<script type="module" src="app.js"></script>
+</html>

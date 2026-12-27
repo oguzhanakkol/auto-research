@@ -1,0 +1,22 @@
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern} % scalable fonts: generating bitmap fonts is not possible in the sandbox
+\usepackage{amsmath, amssymb, amsthm, booktabs, listings, hyperref}
+
+% Lean code, unicode included: \begin{lstlisting} ... \end{lstlisting}
+\lstset{
+  basicstyle=\ttfamily\small, breaklines=true, columns=fullflexible, extendedchars=true,
+  literate={ℕ}{{$\mathbb{N}$}}1 {ℤ}{{$\mathbb{Z}$}}1 {ℚ}{{$\mathbb{Q}$}}1 {ℝ}{{$\mathbb{R}$}}1
+    {∀}{{$\forall$}}1 {∃}{{$\exists$}}1 {∈}{{$\in$}}1 {∑}{{$\sum$}}1 {¬}{{$\neg$}}1 {∧}{{$\land$}}1
+    {∨}{{$\lor$}}1 {→}{{$\to$}}1 {↔}{{$\leftrightarrow$}}1 {←}{{$\leftarrow$}}1 {≤}{{$\le$}}1
+    {≥}{{$\ge$}}1 {≠}{{$\ne$}}1 {∣}{{$\mid$}}1 {·}{{$\cdot$}}1 {⟨}{{$\langle$}}1 {⟩}{{$\rangle$}}1
+    {ε}{{$\varepsilon$}}1 {δ}{{$\delta$}}1 {λ}{{$\lambda$}}1
+}
+
+\title{Title}
+\author{}
+
+\begin{document}
+\maketitle
+
+\end{document}
